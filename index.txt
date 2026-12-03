@@ -19,13 +19,7 @@ http://dns.explouddev.com:80/992005733/61992005733/232224
 http://dns.explouddev.com:80/992005733/61992005733/232227
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSald0yqhZrwsYICVcmngzAdkZ0u0hsPHPK5ZFH8y_wqseU0wf-6gJmg&s=10" group-title="VARIEDADES", DISCOVERY H&H 1
-http://hls1.sua.tv/live/discoveryhehfhd/s.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSald0yqhZrwsYICVcmngzAdkZ0u0hsPHPK5ZFH8y_wqseU0wf-6gJmg&s=10" group-title="VARIEDADES", DISCOVERY H&H 2
-http://189.76.71.35:8555/live/cdn_stonetv/cdn_stonetv/1155.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSald0yqhZrwsYICVcmngzAdkZ0u0hsPHPK5ZFH8y_wqseU0wf-6gJmg&s=10" group-title="VARIEDADES", DISCOVERY H&H 3
-https://t5r4e3w2q1y0.s21-cloudfront-net.lat/test/%2Fdiscoveryhh.m3u8
+https://cdn-5.nxplay.com.br/DISCOVERY_HH/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhKPqoPQpGKdGYZ3MRivnUdfH4SEX-iz3tFLgrbBz4lQ&s=10" group-title="VARIEDADES", LIFETIME 1
 http://138.204.86.4:8080/LIFE_TIME_HD/index.m3u8
@@ -54,6 +48,9 @@ http://79.127.238.228:14455/m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globoplay-novelas-br.png?raw=true" group-title="Canais | NOVELAS", GLOBOPLAY NOVELAS HD 2
 https://a5a7158118e59ee590424b55bb9aed17.sv-nl-05-cloudfront-net.lat/rafael/globonovelas.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globoplay-novelas-br.png?raw=true" group-title="Canais | NOVELAS", GLOBOPLAY NOVELAS HD 3
+http://79.127.238.228:14455
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM835afIVxRx7XXDpGYLd-R7tLj6ks9rIZZMEo00h5IA&s=10" group-title="Canais | NOVELAS", TNT NOVELAS HD
 http://45.162.64.114/TNT_NOVELAS/index.m3u8
 
@@ -64,12 +61,15 @@ http://64.31.42.166:14853
 http://200.77.176.130/RECORD/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/record-br.png?raw=true" group-title="VARIEDADES", RecordTV 2 SP
-http://79.127.238.228:14057/m3u8
+http://streaming.sattvgo.com.br//RECORD/tracks-v1a1/mono.ts.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/record-br.png?raw=true" group-title="VARIEDADES", RecordTV 3 interior
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/record-br.png?raw=true" group-title="VARIEDADES", RecordTV 3
+https://streamer.sattvacabo.com.br/RECORD_RIO/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/record-br.png?raw=true" group-title="VARIEDADES", RecordTV 4 interior
 http://200.77.176.130:8000/udp/224.0.0.4:49152
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/record-br.png?raw=true" group-title="VARIEDADES", RecordTV 4 Rio
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/record-br.png?raw=true" group-title="VARIEDADES", RecordTV 5 Rio
 http://dns.explouddev.com/live/632270679/F823j7133R/528661.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5eiq_42t1h-ngWbgqYPoRx3-F3kvrrvMJf8RLjRrooUJfnp6hO3mF3tud&s=10" group-title="VARIEDADES", GLOBOPLAY
@@ -78,8 +78,11 @@ http://79.127.238.228:14455/m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globo-br.png?raw=true" group-title="VARIEDADES", GLOBO RIO 1
 http://138.204.86.4:8080/GLOBO_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globo-br.png?raw=true" group-title="VARIEDADES", GLOBO SP
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globo-br.png?raw=true" group-title="VARIEDADES", GLOBO SP 1
 http://dns.explouddev.com/live/632270679/F823j7133R/289881.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globo-br.png?raw=true" group-title="VARIEDADES", GLOBO SP 2
+https://streamer.sattvacabo.com.br/GLOBO_SP/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/tc1ALuu.png" group-title="VARIEDADES", SBT SP
 http://200.77.176.130/SBT/index.m3u8
@@ -87,12 +90,11 @@ http://200.77.176.130/SBT/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/tc1ALuu.png" group-title="VARIEDADES", SBT RIO
 http://iptv.vivatele.com/live/viva_padrao/viva2384/2.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ0RqofikonhP-FzvRAr9Fs3T8VZ4zT2m6Wq3dv6Y_2A&s=10" gro" group-title="VARIEDADES", Discovery Channel HD
-https://f8umt2oop68t.sbs/live/secure/m9b7WkBm9QuqTQdhJy-bLzRG6324iL9IUjjd78JVOnI/1790397230/dbbaed95d95cadad/discoverychannel/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ0RqofikonhP-FzvRAr9Fs3T8VZ4zT2m6Wq3dv6Y_2A&s=10" gro" group-title="VARIEDADES", Discovery Channel HD 1
+http://138.204.86.4:8080/DISCOVERY_HD/index.m3u8
 
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ0RqofikonhP-FzvRAr9Fs3T8VZ4zT2m6Wq3dv6Y_2A&s=10" group-title="VARIEDADES", Discovery Channel SD
-http://149.102.252.201:80/171350/B89tAq/71866.ts
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ0RqofikonhP-FzvRAr9Fs3T8VZ4zT2m6Wq3dv6Y_2A&s=10" group-title="VARIEDADES", Discovery Channel HD 2
+https://cdn-5.nxplay.com.br/DISCOVERY_CHANNEL/tracks-v1a1/mono.ts.m3u8
 
 
 
