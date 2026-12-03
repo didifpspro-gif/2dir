@@ -1,12 +1,12 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="" tvg-logo="imagem" group-title="24 HORAS", todo munfo odeia cris
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.pinimg.com/236x/d0/8c/12/d08c123244ef988866e6e301b361e182.jpg" group-title="24 HORAS", todo munfo odeia cris
 http://dns.explouddev.com:80/992005733/61992005733/272669
 
-#EXTINF:-1 tvg-id="" tvg-logo="imagem" group-title="24 HORAS",Um maluco no pedaço
+#EXTINF:-1 tvg-id="" tvg-logo="https://s2-g1.glbimg.com/dzE4tc-OFDXQsbtrMKyNurZgGUQ=/0x0:1024x576/600x0/smart/filters:gifv():strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/F/R/xO2oDeSKK53LUAuQ3WfQ/787719004-will-smith-compos-musica-de-um-maluco-no-pedaco-em-minutos-reproducao-1024x576.png" group-title="24 HORAS",Um maluco no pedaço
 http://dns.explouddev.com:80/992005733/61992005733/272677
 
-#EXTINF:-1 tvg-id="" tvg-logo="imagem" group-title="24 HORAS", Eu a patroa e as crianças
+#EXTINF:-1 tvg-id="" tvg-logo="https://http2.mlstatic.com/D_NQ_NP_691743-MLB75286064663_032024-O.webp" group-title="24 HORAS", Eu a patroa e as crianças
 http://dns.explouddev.com:80/992005733/61992005733/272664
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_oGeZw0YNjXmkzmTsBaM8aMjJ3LTRnb-7_mPHqdbeVw&s=10" group-title="24 HORAS", CHAVES 
