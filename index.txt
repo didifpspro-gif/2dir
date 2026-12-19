@@ -184,7 +184,7 @@ http://dns.explouddev.com/live/292330036/5179425/274649.m3u8
 
 
 
-####### Canais | ESPORTES⚽ ##########
+####### Canais | ESPORTES BRASIL⚽ ##########
 http://185.152.67.187:14474/BandSports
 #EXTINF:-1 tvg-id="BAND SPORTS" tvg-name="BAND SPORTS" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="Canais | ESPORTES", Band Sports HD
 http://45.162.64.114/BAND_SPORTS/tracks-v1a1/mono.ts.m3u8
@@ -198,17 +198,17 @@ https://cng-cngt-samsungtvplus-br.otteravision.com/cng/cngt/cngt_1080.m3u8
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist1080p.m3u8
 
 #EXTINF:-1 tvg-id="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE HD
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="ESPORTES", COMBATE1
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title=""Canais | ESPORTES", COMBATE1
 https://2910.playerembcanais.com/combate
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="ESPORTES", COMBATE
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title=""Canais | ESPORTES", COMBATE
 https://d1-ywppjexvlyulasvmgzjdftfjikth2210oq80soveui6lkbi2iza2zf.cdn13embed.xyz/combate/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="ESPORTES", COMBATE2
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title=""Canais | ESPORTES", COMBATE2
 http://dns.explouddev.com:80/992005733/61992005733/21232
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="ESPORTES", COMBATE3
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title=""Canais | ESPORTES", COMBATE3
 http://dns.explouddev.com:80/992005733/61992005733/118753
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="ESPORTES", COMBATE4
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title=""Canais | ESPORTES", COMBATE4
 http://dns.explouddev.com:80/992005733/61992005733/238
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="ESPORTES", COMBATE5
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title=""Canais | ESPORTES", COMBATE5
 http://46.151.196.223:14468
 
 
