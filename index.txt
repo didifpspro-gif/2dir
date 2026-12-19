@@ -646,45 +646,45 @@ https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja_h265.m3u8
 https://cdn-luzilandi-10589.ciclano.io:1443/luzilandi-10589/luzilandi-10589/chunklist_w248001084.m3u8
 #EXTINF:-1 tvg-id="" tvg-name=""
 
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 1
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 1
 http://dns.explouddev.com:80/992005733/61992005733/18253
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 2
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 2
 http://dns.explouddev.com:80/992005733/61992005733/18254
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 3
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 3
 http://dns.explouddev.com:80/992005733/61992005733/18255
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 4
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 4
 http://dns.explouddev.com:80/992005733/61992005733/18256
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 5
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 5
 http://dns.explouddev.com:80/992005733/61992005733/18257
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 6
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 6
 http://dns.explouddev.com:80/992005733/61992005733/18258
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 7
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 7
 http://dns.explouddev.com:80/992005733/61992005733/18259
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 8
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 8
 http://dns.explouddev.com:80/992005733/61992005733/18260
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 9
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 9
 http://dns.explouddev.com:80/992005733/61992005733/18261
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 10
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 10
 http://dns.explouddev.com:80/992005733/61992005733/560375
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 11
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 11
 http://dns.explouddev.com:80/992005733/61992005733/560376
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 12
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 12
 http://dns.explouddev.com:80/992005733/61992005733/560377
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 13
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 13
 http://dns.explouddev.com:80/992005733/61992005733/560378
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 14
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 14
 http://dns.explouddev.com:80/992005733/61992005733/560379
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 15
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 15
 http://dns.explouddev.com:80/992005733/61992005733/560380
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 16
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 16
 http://dns.explouddev.com:80/992005733/61992005733/560381
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 17
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 17
 http://dns.explouddev.com:80/992005733/61992005733/560382
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 18
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 18
 http://dns.explouddev.com:80/992005733/61992005733/560383
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 19
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 19
 http://dns.explouddev.com:80/992005733/61992005733/560384
-#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 20
+#EXTINF:-1 tvg-logo="https://tinyurl.com/cinema-sky" group-title="SKY CINEMA", SKY CINEMA 20
 http://dns.explouddev.com:80/992005733/61992005733/560385
 
 
