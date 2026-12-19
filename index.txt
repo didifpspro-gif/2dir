@@ -646,6 +646,48 @@ https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja_h265.m3u8
 https://cdn-luzilandi-10589.ciclano.io:1443/luzilandi-10589/luzilandi-10589/chunklist_w248001084.m3u8
 #EXTINF:-1 tvg-id="" tvg-name=""
 
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 1
+http://dns.explouddev.com:80/992005733/61992005733/18253
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 2
+http://dns.explouddev.com:80/992005733/61992005733/18254
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 3
+http://dns.explouddev.com:80/992005733/61992005733/18255
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 4
+http://dns.explouddev.com:80/992005733/61992005733/18256
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 5
+http://dns.explouddev.com:80/992005733/61992005733/18257
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 6
+http://dns.explouddev.com:80/992005733/61992005733/18258
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 7
+http://dns.explouddev.com:80/992005733/61992005733/18259
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 8
+http://dns.explouddev.com:80/992005733/61992005733/18260
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 9
+http://dns.explouddev.com:80/992005733/61992005733/18261
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 10
+http://dns.explouddev.com:80/992005733/61992005733/560375
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 11
+http://dns.explouddev.com:80/992005733/61992005733/560376
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 12
+http://dns.explouddev.com:80/992005733/61992005733/560377
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 13
+http://dns.explouddev.com:80/992005733/61992005733/560378
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 14
+http://dns.explouddev.com:80/992005733/61992005733/560379
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 15
+http://dns.explouddev.com:80/992005733/61992005733/560380
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 16
+http://dns.explouddev.com:80/992005733/61992005733/560381
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 17
+http://dns.explouddev.com:80/992005733/61992005733/560382
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 18
+http://dns.explouddev.com:80/992005733/61992005733/560383
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 19
+http://dns.explouddev.com:80/992005733/61992005733/560384
+#EXTINF:-1 tvg-logo="https://shre.ink/G5Nu" group-title="SKY CINEMA", SKY CINEMA 20
+http://dns.explouddev.com:80/992005733/61992005733/560385
+
+
 #### Canais | FILMES E SÉRIE ###########
 http://45.190.28.50/SONY_HD/index.m3u8
 #EXTINF:-1 tvg-id="A&E" tvg-name="A&E" tvg-logo="https://imgur.com/EYAmbe4.png" group-title="Canais | FILMES E SERIES",A&E HD
