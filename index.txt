@@ -197,16 +197,14 @@ https://cng-cngt-samsungtvplus-br.otteravision.com/cng/cngt/cngt_1080.m3u8
 #EXTINF:-1 tvg-id="GeTV" tvg-name="GeTV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/ge-tv-br.png?raw=true" group-title="Canais | ESPORTES", GE TV HD
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE
-https://2910.playerembcanais.com/combate
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE1
-https://d1-ywppjexvlyulasvmgzjdftfjikth2210oq80soveui6lkbi2iza2zf.cdn13embed.xyz/combate/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE2
-http://dns.explouddev.com:80/992005733/61992005733/21232
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE3
-http://dns.explouddev.com:80/992005733/61992005733/118753
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE4
 http://dns.explouddev.com:80/992005733/61992005733/238
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE5
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE
+https://d1-ywppjexvlyulasvmgzjdftfjikth2210oq80soveui6lkbi2iza2zf.cdn13embed.xyz/combate/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE
+http://dns.explouddev.com:80/992005733/61992005733/21232
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE
+http://dns.explouddev.com:80/992005733/61992005733/118753
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE
 http://46.151.196.223:14468
 
 
