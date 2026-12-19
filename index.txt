@@ -198,9 +198,9 @@ https://cng-cngt-samsungtvplus-br.otteravision.com/cng/cngt/cngt_1080.m3u8
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist1080p.m3u8
 
 #EXTINF:-1 tvg-id="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE HD
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title=""Canais | ESPORTES", COMBATE1
-https://2910.playerembcanais.com/combate
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title=""Canais | ESPORTES", COMBATE
+https://2910.playerembcanais.com/combate
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title=""Canais | ESPORTES", COMBATE1
 https://d1-ywppjexvlyulasvmgzjdftfjikth2210oq80soveui6lkbi2iza2zf.cdn13embed.xyz/combate/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title=""Canais | ESPORTES", COMBATE2
 http://dns.explouddev.com:80/992005733/61992005733/21232
