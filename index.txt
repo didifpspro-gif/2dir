@@ -184,7 +184,8 @@ http://dns.explouddev.com/live/292330036/5179425/274649.m3u8
 
 
 
-####### Canais | ESPORTES  🇧🇷⚽ ##########
+######## Canais | BR | ESPORTES 🇧🇷 ##########
+####### 🇧🇷 ##########
 http://185.152.67.187:14474/BandSports
 #EXTINF:-1 tvg-id="BAND SPORTS" tvg-name="BAND SPORTS" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="Canais | ESPORTES", Band Sports HD
 http://45.162.64.114/BAND_SPORTS/tracks-v1a1/mono.ts.m3u8
