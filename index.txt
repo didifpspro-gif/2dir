@@ -186,26 +186,28 @@ http://dns.explouddev.com/live/292330036/5179425/274649.m3u8
 
 ######## Canais | BR | ESPORTES 🇧🇷 ##########
 ####### 🇧🇷 ##########
+#EXTINF:-1 tvg-id="BAND SPORTS" tvg-name="BAND SPORTS" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="Canais | BR | ESPORTES 🇧🇷", Band Sports HD
 http://185.152.67.187:14474/BandSports
-#EXTINF:-1 tvg-id="BAND SPORTS" tvg-name="BAND SPORTS" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="Canais | ESPORTES", Band Sports HD
+#EXTINF:-1 tvg-id="BAND SPORTS" tvg-name="BAND SPORTS" tvg-logo="https://i.imgur.com/EuPvzJe.png" group-title="Canais | BR | ESPORTES 🇧🇷", Band Sports HD
 http://45.162.64.114/BAND_SPORTS/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="XSports" tvg-name="XSports" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/x-sports-br.png?raw=true" group-title="Canais | ESPORTES", Xsports HD
+#EXTINF:-1 tvg-id="XSports" tvg-name="XSports" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/x-sports-br.png?raw=true" group-title="Canais | BR | ESPORTES 🇧🇷", Xsports HD
 http://dns.explouddev.com/live/292330036/5179425/580835.m3u8
-#EXTINF:-1 tvg-id="CazéTV" tvg-name="CazéTV" tvg-logo="https://i.imgur.com/oJJ8AAI.png" group-title="Canais | ESPORTES", Cazé TV HD
+#EXTINF:-1 tvg-id="CazéTV" tvg-name="CazéTV" tvg-logo="https://i.imgur.com/oJJ8AAI.png" group-title="Canais | BR | ESPORTES 🇧🇷", Cazé TV HD
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/1080p-cc/index.m3u8
-#EXTINF:-1 tvg-id="Canal Goat" tvg-name="Canal Goat" tvg-logo="https://i.imgur.com/j91PkWC.png" group-title="Canais | ESPORTES", Canal Goat HD
+#EXTINF:-1 tvg-id="Canal Goat" tvg-name="Canal Goat" tvg-logo="https://i.imgur.com/j91PkWC.png" group-title="Canais | BR | ESPORTES 🇧🇷", Canal Goat HD
 https://cng-cngt-samsungtvplus-br.otteravision.com/cng/cngt/cngt_1080.m3u8
-#EXTINF:-1 tvg-id="GeTV" tvg-name="GeTV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/ge-tv-br.png?raw=true" group-title="Canais | ESPORTES", GE TV HD
+#EXTINF:-1 tvg-id="GeTV" tvg-name="GeTV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/ge-tv-br.png?raw=true" group-title="Canais | BR | ESPORTES 🇧🇷", GE TV HD
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist1080p.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | BR | ESPORTES 🇧🇷", COMBATE
 http://dns.explouddev.com:80/992005733/61992005733/238
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | BR | ESPORTES 🇧🇷", COMBATE
 https://d1-ywppjexvlyulasvmgzjdftfjikth2210oq80soveui6lkbi2iza2zf.cdn13embed.xyz/combate/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | BR | ESPORTES 🇧🇷", COMBATE
 http://dns.explouddev.com:80/992005733/61992005733/21232
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | BR | ESPORTES 🇧🇷", COMBATE
 http://dns.explouddev.com:80/992005733/61992005733/118753
-#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | ESPORTES", COMBATE
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HIiZUQN.png" group-title="Canais | BR | ESPORTES 🇧🇷", COMBATE
 http://46.151.196.223:14468
 
 
