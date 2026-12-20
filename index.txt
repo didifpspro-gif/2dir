@@ -90,6 +90,8 @@ http://38.58.177.30:14310
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6p6r9AM.png" group-title="Canais | ESPN", Disney Plus 13
 http://38.58.177.30:14311
 #EXTINF:-1 tvg-id="SporTV" tvg-logo="https://i.postimg.cc/gr9x3z71/Spor-TV-2021.png" group-title="Canais | SporTV", SporTV HD
+http://45.185.15.154:9080/stream/15/index.m3u8
+#EXTINF:-1 tvg-id="SporTV" tvg-logo="https://i.postimg.cc/gr9x3z71/Spor-TV-2021.png" group-title="Canais | SporTV", SporTV HD
 http://195.178.110.110/sportv/index.m3u8
 #EXTINF:-1 tvg-id="SporTV" tvg-logo="https://i.postimg.cc/gr9x3z71/Spor-TV-2021.png" group-title="Canais | SporTV", SporTV HD²
 https://stream.s23-cloudfront-net.lat/8e8e8b142192ea65/sportv.m3u8
