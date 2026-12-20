@@ -103,6 +103,8 @@ http://195.178.110.110/sportv2/index.m3u8
 https://t5r4e3w2q1y0ty.s23-cloudfront-net.lat/_temp/sportv2.m3u8
 #EXTINF:-1 tvg-id="SporTV2" tvg-name="SporTV 2" tvg-logo="https://i.imgur.com/pBiUnb2.png" group-title="Canais | SporTV", SporTV 2 fHD
 http://38.68.134.81:14041
+#EXTINF:-1 tvg-id="SporTV3" tvg-name="SporTV 3" tvg-logo="https://i.imgur.com/mWOR8pi.png" group-title="Canais | SporTV", SporTV 3 COMBATE
+http://45.185.15.154:9080/stream/31/index.m3u8
 #EXTINF:-1 tvg-id="SporTV3" tvg-name="SporTV 3" tvg-logo="https://i.imgur.com/mWOR8pi.png" group-title="Canais | SporTV", SporTV 3 HD
 http://195.178.110.110/sportv3/index.m3u8
 #EXTINF:-1 tvg-id="SporTV3" tvg-name="SporTV 3" tvg-logo="https://i.imgur.com/mWOR8pi.png" group-title="Canais | SporTV", SporTV 3 HD²
@@ -247,8 +249,6 @@ http://dns.explouddev.com/live/292330036/5179425/273453.m3u8
 http://dns.explouddev.com/live/292330036/5179425/111995.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/0jSR6yG.png" group-title="Canais | PT - ESPORTES 🇵🇹", Sport•TV 2 HD
 http://dns.explouddev.com/live/292330036/5179425/111998.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6Dw3GUx.png" group-title="Canais | PT - ESPORTES 🇵🇹", Sport•TV 3 COMBATE
-http://45.185.15.154:9080/stream/31/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6Dw3GUx.png" group-title="Canais | PT - ESPORTES 🇵🇹", Sport•TV 3 HD
 http://dns.explouddev.com/live/292330036/5179425/112000.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mJlbVfW.png" group-title="Canais | PT - ESPORTES 🇵🇹", Sport•TV 4 HD
