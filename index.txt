@@ -1,9 +1,9 @@
 #EXTM3U
 
 
-#EXTINF:-1 tvg-id="ESPN" tvg-name="VER JOGOS DO DIA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf38
+#EXTINF:-1 tvg-id="JOGOS DO DIA" tvg-name="VER JOGOS DO DIA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf38
 IDwhPcG9Iwyg4LEIRcCc94qCMIsKp-i7OQyeUgIA&s=10" group-title="Canais | VER JOGOS DO DIA", JOGOS DE HOJE
-http://cdn.xcore.ca:80/live/hjpyai/z6y2hh/86702.ts
+https://onefootball.com/de/spiele
 #EXTINF:-1 tvg-id="ESPN" tvg-name="ESPN" tvg-logo="https://i.imgur.com/CkoAvYH.png" group-title="Canais | ESPN", ESPN HD
 http://138.204.86.4:8080/ESPN_HD/index.m3u8
 #EXTINF:-1 tvg-id="ESPN" tvg-name="ESPN" tvg-logo="https://i.imgur.com/CkoAvYH.png" group-title="Canais | ESPN", ESPN HD²
