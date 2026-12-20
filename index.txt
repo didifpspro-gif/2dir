@@ -480,7 +480,8 @@ https://azt-cz.otteravision.com/azt/cz/cz_720p_high.m3u8
 https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name=""
 
-EXTINF:-1 tvg-logo="https://quinto-canal.com/wp-content/uploads/2023/03/SIC-Novelas-logo-768x410.jpg" group-title="Canais | NOVELAS", Sic Novelas Pt
+#EXTINF:-1 tvg-id="Globo" tvg-name="Globo" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globo-br.png?raw=true" group-title="Canais | GLOBO",TV Globo
+http://45.185.15.154:9080/stream/13/index.m3u8
 #EXTINF:-1 tvg-id="Globo" tvg-name="Globo" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globo-br.png?raw=true" group-title="Canais | GLOBO",TV Globo | Rio HD
 http://138.204.86.4:8080/GLOBO_HD/index.m3u8
 #EXTINF:-1 tvg-id="Globo" tvg-name="Globo" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globo-br.png?raw=true" group-title="Canais | GLOBO",TV Globo | Rio fHD
@@ -489,8 +490,6 @@ http://dns.explouddev.com/live/292330036/5179425/2376.m3u8
 http://gerenciar.vivatele.com:80/viva_padrao/viva2384/1
 #EXTINF:-1 tvg-id="GLOBO SÃO PAULO" tvg-name="GLOBO SÃO PAULO" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globo-br.png?raw=true" group-title="Canais | GLOBO",TV Globo | SP HD
 http://dns.explouddev.com/live/292330036/5179425/289881.m3u8
-#EXTINF:-1 tvg-id="" tvg-name=""
-
 EXTINF:-1 tvg-id="GLOBO SÃO PAULO" tvg-name="GLOBO SÃO PAULO" tvg-logo="https://i.imgur.com/6XWRnNX.png" group-title="Canais | GLOBO", EPTV | Campinas - SP HD
 #EXTINF:-1 tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globo-br.png?raw=true" group-title="Canais | GLOBO", TV Globo | DF HD
 http://dns.explouddev.com/live/292330036/5179425/2452.m3u8
