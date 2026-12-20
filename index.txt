@@ -905,3 +905,14 @@ http://dns.explouddev.com:80/992005733/61992005733/551244
 
 
 
+
+
+
+
+
+#EXTINF:-1 tvg-logo="" group-title="Canais | TABELA DE FILMES ", LANÇAMENTOS 2026
+https://gistpad.com/raw/filmes-by-izace
+
+
+
+
