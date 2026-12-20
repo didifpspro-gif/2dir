@@ -2,7 +2,7 @@
 
 
 #EXTINF:-1 tvg-id="ESPN" tvg-name="ESPN" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf38
-IDwhPcG9Iwyg4LEIRcCc94qCMIsKp-i7OQyeUgIA&s=10" group-title="Canais | JOGOS DO DIA
+IDwhPcG9Iwyg4LEIRcCc94qCMIsKp-i7OQyeUgIA&s=10" group-title="Canais | ESPN", JOGOS DO DIA
 http://cdn.xcore.ca:80/live/hjpyai/z6y2hh/86702.ts
 #EXTINF:-1 tvg-id="ESPN" tvg-name="ESPN" tvg-logo="https://i.imgur.com/CkoAvYH.png" group-title="Canais | ESPN", ESPN HD
 http://138.204.86.4:8080/ESPN_HD/index.m3u8
