@@ -895,4 +895,17 @@ https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1755898069.m3u8
 http://dns.explouddev.com/live/292330036/5179425/232224.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BatygW5.png" group-title="Canais | 24 HORAS", CHAPOLIN | 24h
 http://dns.explouddev.com/live/292330036/5179425/232227.m3u8
+#EXTINF:-1 tvg-logo="https://ogimg.infoglobo.com.br/in/20166684-078-a0c/FT1086A/2010-349880129-2010091301865_20100913.jpg" group-title="Canais | 24 HORAS", OS TRAPALHÕES | 24h
+http://dns.explouddev.com:80/992005733/61992005733/272662
+#EXTINF:-1 tvg-logo="https://conteudo.imguol.com.br/c/entretenimento/ea/2017/08/14/final-de-todo-mundo-odeia-o-chris---estranho-1502739738433_v2_1x1.jpg" group-title="Canais | 24 HORAS", TODO MUNDO ODEIA O CRIS | 24h
+http://dns.explouddev.com:80/992005733/61992005733/272669
+#EXTINF:-1 tvg-logo="https://opopular.com.br/image/policy:1.2116591:1678095503/image.jpg?f=3x2" group-title="Canais | 24 HORAS", UM MALUCO NO PEDAÇO | 24h
+http://dns.explouddev.com:80/992005733/61992005733/272677
+#EXTINF:-1 tvg-logo="https://sm.ign.com/t/ign_br/screenshot/default/my-wife-and-kids-1491619669_1f2m.1200.jpg" group-title="Canais | 24 HORAS", EU A PATROA E AS CRIANÇAS | 24h
+http://dns.explouddev.com:80/992005733/61992005733/272664
+#EXTINF:-1 tvg-logo="https://tinyurl.com/largados-e-pelados5165" group-title="Canais | 24 HORAS", LARGADOS E PELADOS | 24h
+http://dns.explouddev.com:80/992005733/61992005733/551244
+#EXTINF:-1 tvg-logo="imagem aqui" group-title="Canais | 24 HORAS", aqui | 24h
+
+
 
