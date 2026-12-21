@@ -917,10 +917,6 @@ http://dns.explouddev.com:80/992005733/61992005733/551244
 
 
 
-#EXTINF:-1 tvg-logo="https://preview.redd.it/whats-the-greatest-movie-sequel-of-all-time-v0-9kfzchn56rmf1.jpeg?width=640&crop=smart&auto=webp&s=33bf2de418045487853b0f0a30e12892c8d20d94" group-title="", 
-https://gistpad.com/raw/filmes-by-izace
-
-
 
 
 
