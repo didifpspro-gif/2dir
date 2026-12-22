@@ -912,9 +912,8 @@ http://dns.explouddev.com:80/992005733/61992005733/551244
 https://gistpad.com/raw/filmes-by-izace
 
 
-#EXTINF:-1 tvg-logo="https://v-img.crazymaplestudios.com/v-images/book_cover_batch/400000000000000407/699863b3-3925-4b6d-af09-8b0fa3c20047.jpg" group-title="SERIES", Seu Marido é Meu
+#EXTINF:-1 tvg-logo="https://v-img.crazymaplestudios.com/v-images/book_cover_batch/400000000000000407/699863b3-3925-4b6d-af09-8b0fa3c20047.jpg" group-title="MINI SERIES", Seu Marido é Meu
 https://stream.mux.com/OpwJo5YUEifetpcSTwTSLzT016yAfbD9UlmQJp2E0187M.m3u8
-https://player.mux.com/OpwJo5YUEifetpcSTwTSLzT016yAfbD9UlmQJp2E0187M
 
 
 
