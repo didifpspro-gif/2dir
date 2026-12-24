@@ -533,20 +533,20 @@ https://cc-l2unazbogzufr.akamaized.net/gpf/tvfl/tvfl_h265.m3u8
 https://ogc-ppah-samsungtvplus-br.otteravision.com/ogc/ppah/ppah.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/UhcRzKB.png" group-title="REALITY", TESTE DE FIDELIDADE (NX)
+#EXTINF:-1 tvg-logo="https://imgur.com/UhcRzKB.png" group-title="Canais | REALITY", TESTE DE FIDELIDADE (NX)
 https://cdn-5.nxplay.com.br/REDETV_TESTE_DA_FIDELIDADE/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-logo="https://imgur.com/brd0cPN.png" group-title="REALITY", MEGA SONHO (NX)
+#EXTINF:-1 tvg-logo="https://imgur.com/brd0cPN.png" group-title="Canais | REALITY", MEGA SONHO (NX)
 https://cdn-5.nxplay.com.br/REDETV_MEGA_SONHO/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://img.platform.wurl.dev/channel/1401/lg/c9a718/LG-Logo-PNG-100x100_v1.png" group-title="REALITY", SONY ONE SHARK TANK BRASIL (LG)
+#EXTINF:-1 tvg-logo="https://img.platform.wurl.dev/channel/1401/lg/c9a718/LG-Logo-PNG-100x100_v1.png" group-title="Canais | REALITY", SONY ONE SHARK TANK BRASIL (LG)
 https://dbf2e4c1e33d49d7b1a2feb7efb03070.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-br_SonyOneSharkTankBrasil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://img.platform.wurl.dev/channel/1401/lg/c9a718/LG-Logo-PNG-100x100_v1.png" group-title="REALITY", SONY ONE SHARK TANK BRASIL (SS)
+#EXTINF:-1 tvg-logo="https://img.platform.wurl.dev/channel/1401/lg/c9a718/LG-Logo-PNG-100x100_v1.png" group-title="Canais | REALITY", SONY ONE SHARK TANK BRASIL (SS)
 https://spt-sonyonesharktankbrasil-1-br.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://img.platform.wurl.dev/channel/1401/lg/c9a718/LG-Logo-PNG-100x100_v1.png" group-title="REALITY", SONY ONE SHARK TANK BRASIL (TCL)
+#EXTINF:-1 tvg-logo="https://img.platform.wurl.dev/channel/1401/lg/c9a718/LG-Logo-PNG-100x100_v1.png" group-title="Canais | REALITY", SONY ONE SHARK TANK BRASIL (TCL)
 https://spt-sonyonesharktankbrasil-1-br.tcl.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://d2yv6y0n3qsl5c.cloudfront.net/MCDGT/MasterchefBrasilLG_LOGO_595x200.png" group-title="REALITY", MASTERCHEF BRASIL (LG)
+#EXTINF:-1 tvg-logo="https://d2yv6y0n3qsl5c.cloudfront.net/MCDGT/MasterchefBrasilLG_LOGO_595x200.png" group-title="Canais | REALITY", MASTERCHEF BRASIL (LG)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00627-banijaygroup-masterchef-lgbr/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://d2yv6y0n3qsl5c.cloudfront.net/MCDGT/MasterchefBrasilLG_LOGO_595x200.png" group-title="REALITY", MASTERCHEF BRASIL (TCL)
+#EXTINF:-1 tvg-logo="https://d2yv6y0n3qsl5c.cloudfront.net/MCDGT/MasterchefBrasilLG_LOGO_595x200.png" group-title="Canais | REALITY", MASTERCHEF BRASIL (TCL)
 https://amg00627-banijay-amg00627c9-tcl-us-3379.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://i.imgur.com/CAO4zsx.png" group-title="Canais | REALITY", A Fazenda Cam Mosaico
