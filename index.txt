@@ -462,6 +462,70 @@ http://170.83.16.50:80/LIFETIME/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/youtv/images/7/72/Lifetime_New_Logo.png/revision/latest?cb=20200922175102" group-title="ESTILO DE VIDA", LIFETIME
 http://179.0.44.23:22080/LIFETIME/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://imgur.com/GSgwwDf.png" group-title="ESTILO DE VIDA", SALON LINE
+https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/SalonLine/SalonLine_BR/SalonLine.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="ESTILO DE VIDA", MERCADO (S138)
+http://138.204.86.4:8080/MARKKET/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="ESTILO DE VIDA", MERCADO (S45)
+http://45.162.64.114/MARKKET/tracks-v1a1/mono.ts.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://nxplay-images.comets.com.br/resize/67d5a2682e5ca_10903c01b98a2dcfc7f96ef2beb23017.png" group-title="ESTILO DE VIDA", DIA TV (LG)
+https://amg19706-diatv-amg19706c1-lg-br-9111.playouts.now.amagi.tv/playlist/amg19706-diatv-diatv-lgbr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://nxplay-images.comets.com.br/resize/67d5a2682e5ca_10903c01b98a2dcfc7f96ef2beb23017.png" group-title="ESTILO DE VIDA", DIA TV (SS)
+https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/DiaEstudio/Dia_TV_BR/Dia_TV.m3u8
+#EXTINF:-1 tvg-logo="https://nxplay-images.comets.com.br/resize/67d5a2682e5ca_10903c01b98a2dcfc7f96ef2beb23017.png" group-title="ESTILO DE VIDA", DIA TV (SP)
+https://fast-channels.b-cdn.net/playlist_fc18f0fd_2d126755.m3u8?bpkio_serviceid=9978b7063e297d84f8e3e29087600654
+
+#EXTINF:-1 tvg-logo="https://imgur.com/O4NnITI.png" group-title="ESTILO DE VIDA", CASA TASTEMADE (MK)
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/f7c48635491c4469852cb546693e72e1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/O4NnITI.png" group-title="ESTILO DE VIDA", CASA TASTEMADE (SS)
+https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Tastemade/TastemadeHome_BR/TastemadeHome.m3u8
+#EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99992530/600x200.png?type=white_cropped" group-title="ESTILO DE VIDA", HOMEFUL (LG)
+https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992530
+#EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99992530/600x200.png?type=white_cropped" group-title="ESTILO DE VIDA", HOMEFUL (TCL)
+https://d3f4oii5n0oeqi.cloudfront.net/11701/88884655/hls/master.m3u8?declaredCC1Language=pt&ads.xumo_channelId=88884655&ads.xumo_streamId=88884655
+
+#EXTINF:-1 tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/fashiontvlogo.png" group-title="ESTILO DE VIDA", FASHION TV (LG)
+https://amg01546-fashiontv-amg01546c1-lg-br-9558.playouts.now.amagi.tv/playlist/amg01546-fashiontv-fashiontv-lgbr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/ogc/linear_channel/anamorphic-logo/400x200/wheplay_lg_400x200.png" group-title="ESTILO DE VIDA", WHE PLAY (OT)
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16871
+#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/ogc/linear_channel/anamorphic-logo/400x200/wheplay_lg_400x200.png" group-title="ESTILO DE VIDA",WHE PLAY (NX)
+https://cdn-5.nxplay.com.br/WHE_PLAY/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/ogc/linear_channel/anamorphic-logo/400x200/wheplay_lg_400x200.png" group-title="ESTILO DE VIDA",WHE PLAY (OF)
+https://origin-fast.b-cdn.net/WHE_PLAY/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/ogc/linear_channel/anamorphic-logo/400x200/wheplay_lg_400x200.png" group-title="ESTILO DE VIDA",WHE PLAY (SS)
+https://cc-codg0y3nex6h2.akamaized.net/ogc/whepl/whepl.m3u8
+
+#EXTINF:-1 tvg-logo="https://lge-static.ottera.tv/prod/ogc/linear_channel/thumbnails/poster/280x400/fitdance-1400x2000.png" group-title="ESTILO DE VIDA", FITDANCE
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15882
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ijXoGYw.png" group-title="ESTILO DE VIDA", CULTNE.TV (LG)
+https://edge-fast3.evrideo.tv/231ed5ca-94a1-466e-94fd-4cf831fcdd2f_1000027150_HLS/video_360640_p_0.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ijXoGYw.png" group-title="ESTILO DE VIDA", CULTNE.TV (SS)
+https://cc-wn1j3f2wnu5lr.akamaized.net/manifest.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/FMfBQWz.png" group-title="ESTILO DE VIDA", BRAZI TV
+https://cbtvnow.com:5866/hls/livest2024.m3u8
+
+
+#EXTINF:-1 tvg-logo="http://baitaconteudo.com/wp-content/uploads/2021/10/life_newLogo.png" group-title="ESTILO DE VIDA", SIM VIDA (NX)
+https://cdn-5.nxplay.com.br/LIFE/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="http://baitaconteudo.com/wp-content/uploads/2021/10/inspire_newLogo.png" group-title="ESTILO DE VIDA", INSPIRE, HISTÓRIAS EXEMPLARES (NX)
+https://cdn-5.nxplay.com.br/INSPIRE/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="http://baitaconteudo.com/wp-content/uploads/2021/10/hello_newLogo.png" group-title="ESTILO DE VIDA", OLÁ TV (NX)
+https://cdn-5.nxplay.com.br/HELLO/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="http://baitaconteudo.com/wp-content/uploads/2021/10/up_newLogo.png" group-title="ESTILO DE VIDA", UP CHANNEL (NX)
+https://cdn-5.nxplay.com.br/UPCHANNEL/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-logo="https://d14vd6r4ppsx57.cloudfront.net/media/brand/Logo_TV_Estilo_png.png" group-title="TV ABERTA", TV ESTILO
+https://stmv8.samcast.com.br/tvestilo/tvestilo/playlist.m3u8
+
+
+
+
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/aNrgArC.png" group-title="Canais | VARIEDADES", Flow TV
 https://cc-l2unazbogzufr.akamaized.net/gpf/tvfl/tvfl_h265.m3u8
