@@ -593,7 +593,23 @@ https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8?ManoTV
 https://azt-cz.otteravision.com/azt/cz/cz_720p_high.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/csBNi2L.png" group-title="Canais | NOVELAS", 13 Teles Séres
 https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
+#EXTINF:-1 tvg-logo="https://preview-amagicloud-globo-live-globo-live.cloudport.amagi.tv/Images/S3/LGDPALOGOCOLOR-400x200.png" group-title="NOVELAS", DPA (LG)
+https://amg00716-globo-amg00716c2-lg-br-9612.playouts.now.amagi.tv/playlist/amg00716-globo-dpa-lgbr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://preview-amagicloud-globo-live-globo-live.cloudport.amagi.tv/Images/S3/LGDPALOGOCOLOR-400x200.png" group-title="NOVELAS", DPA (SS)
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/DPA_Fast_BR/DPA_Fast.m3u8
+#EXTINF:-1 tvg-logo="https://preview-amagicloud-globo-live-globo-live.cloudport.amagi.tv/Images/S3/LGDPALOGOCOLOR-400x200.png" group-title="NOVELAS", DPA (TCL)
+https://amg00716-globo-amg00716c2-tcl-br-9497.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/D2yqacm.png" group-title="NOVELAS", TELA BRASIL TV
+https://stmv.webtvninjas.com.br/mailson6054/mailson6054/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/davbBNf.png" group-title="NOVELAS", REVIVA
+https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/69c716efeac9a2720ebcaaff/colorLogoPNG_1781797595430.png" group-title="NOVELAS", GRACHI
+https://jmp2.uk/plu-69c716efeac9a2720ebcaaff.m3u8
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG_1785430486083.png" group-title="NOVELAS", PLUTO TV NOVELAS
+https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8
 #EXTINF:-1 tvg-id="" tvg-name=""
+
+
 
 #EXTINF:-1 tvg-id="Globo" tvg-name="Globo" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globo-br.png?raw=true" group-title="Canais | GLOBO",TV Globo
 http://45.185.15.154:9080/stream/13/index.m3u8
