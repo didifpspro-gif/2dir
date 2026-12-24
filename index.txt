@@ -519,13 +519,6 @@ https://cdn-5.nxplay.com.br/HELLO/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="http://baitaconteudo.com/wp-content/uploads/2021/10/up_newLogo.png" group-title="ESTILO DE VIDA", UP CHANNEL (NX)
 https://cdn-5.nxplay.com.br/UPCHANNEL/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-logo="https://d14vd6r4ppsx57.cloudfront.net/media/brand/Logo_TV_Estilo_png.png" group-title="TV ABERTA", TV ESTILO
-https://stmv8.samcast.com.br/tvestilo/tvestilo/playlist.m3u8
-
-
-
-
-
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/aNrgArC.png" group-title="Canais | VARIEDADES", Flow TV
 https://cc-l2unazbogzufr.akamaized.net/gpf/tvfl/tvfl_h265.m3u8
